@@ -1,0 +1,34 @@
+# Los secretos se montan como archivos en /run/secrets (carpeta secrets/ fuera del repositorio).
+services:
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"       # solo accesible desde el equipo (laboratorio)
+    environment:
+      JWT_SECRET_FILE: /run/secrets/jwt_secret
+      API_CLIENT_ID_FILE: /run/secrets/api_client_id
+      API_CLIENT_SECRET_SHA256_FILE: /run/secrets/api_client_secret_sha256
+      DB_PATH: /data/tienda.db
+      LOG_FILE: /data/bitacora_seguridad.jsonl
+    secrets:
+      - jwt_secret
+      - api_client_id
+      - api_client_secret_sha256
+    volumes:
+      - datos:/data
+    read_only: true                  # sistema de archivos de solo lectura
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL                          # sin capacidades Linux extra
+    security_opt:
+      - no-new-privileges:true       # sin escalada de privilegios
+secrets:
+  jwt_secret:
+    file: ./secrets/jwt_secret.txt
+  api_client_id:
+    file: ./secrets/api_client_id.txt
+  api_client_secret_sha256:
+    file: ./secrets/api_client_secret_sha256.txt
+volumes:
+  datos:

@@ -1,0 +1,7 @@
+[OK ] Politica 8   arranque sin la variable JWT_SECRET            esperado=no inicia obtenido=codigo de salida 1
+[OK ] Politica 8   puerto 8001 sin servicio activo                esperado=cerrado obtenido=cerrado
+[OK ] Politica 3   token solo-lectura consulta inventario         esperado=200 obtenido=200 (el token es valido)
+[OK ] Politica 3   mismo token intenta crear una venta            esperado=403 obtenido=403 (falta ventas:crear)
+[OK ] Politica 10  peticiones 1 a 100 con el mismo token          esperado=100 x 200 obtenido=100 x 200
+[OK ] Politica 10  peticion 101 en el mismo minuto                esperado=429 obtenido=429
+6/6 comprobaciones correctas. Evidencia en evidencia_politicas.txt

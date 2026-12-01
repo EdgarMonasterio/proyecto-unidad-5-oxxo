@@ -1,0 +1,52 @@
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "login_exitoso", "ip": "127.0.0.1", "usuario": "cliente-lab"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/auth/token", "estado": 200, "ip": "127.0.0.1", "ms": 7, "request_id": "530d0ae98197"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "venta_registrada", "usuario": "cliente-lab", "venta_id": "c1496ef91852464196d592a728b494db", "tienda_id": 7, "monto_centavos": 15000}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/api/ventas", "estado": 201, "ip": "127.0.0.1", "ms": 17, "request_id": "40e36a5c6f7f"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "WARNING", "evento": "auth_fallida", "ip": "127.0.0.1", "ruta": "/api/ventas", "motivo": "sin_token"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/api/ventas", "estado": 401, "ip": "127.0.0.1", "ms": 2, "request_id": "4abc6d653b6b"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "WARNING", "evento": "auth_fallida", "ip": "127.0.0.1", "ruta": "/api/inventario/REFR-600", "motivo": "token_invalido"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "peticion", "metodo": "GET", "ruta": "/api/inventario/REFR-600", "estado": 401, "ip": "127.0.0.1", "ms": 3, "request_id": "dd293fc09189"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "WARNING", "evento": "auth_fallida", "ip": "127.0.0.1", "ruta": "/api/inventario/REFR-600", "motivo": "token_invalido"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "peticion", "metodo": "GET", "ruta": "/api/inventario/REFR-600", "estado": 401, "ip": "127.0.0.1", "ms": 2, "request_id": "a3a5627d36ae"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "peticion", "metodo": "GET", "ruta": "/api/inventario/REFR-600", "estado": 200, "ip": "127.0.0.1", "ms": 6, "request_id": "a1ba64d71ac9"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "WARNING", "evento": "validacion_fallida", "ip": "127.0.0.1", "ruta": "/api/inventario/' OR '1'='1", "campos": ["path.sku"]}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "peticion", "metodo": "GET", "ruta": "/api/inventario/' OR '1'='1", "estado": 422, "ip": "127.0.0.1", "ms": 3, "request_id": "f51eefafe14d"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "WARNING", "evento": "validacion_fallida", "ip": "127.0.0.1", "ruta": "/api/inventario/x'; DROP TABLE inventario;--", "campos": ["path.sku"]}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "peticion", "metodo": "GET", "ruta": "/api/inventario/x'; DROP TABLE inventario;--", "estado": 422, "ip": "127.0.0.1", "ms": 3, "request_id": "1d7f3e60b037"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "WARNING", "evento": "validacion_fallida", "ip": "127.0.0.1", "ruta": "/api/inventario/' UNION SELECT 1,2,3--", "campos": ["path.sku"]}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "peticion", "metodo": "GET", "ruta": "/api/inventario/' UNION SELECT 1,2,3--", "estado": 422, "ip": "127.0.0.1", "ms": 3, "request_id": "fb58fd38082a"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "WARNING", "evento": "validacion_fallida", "ip": "127.0.0.1", "ruta": "/api/ventas", "campos": ["body.monto_centavos"]}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/api/ventas", "estado": 422, "ip": "127.0.0.1", "ms": 3, "request_id": "c7ac3e6e6e10"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "WARNING", "evento": "validacion_fallida", "ip": "127.0.0.1", "ruta": "/api/ventas", "campos": ["body.monto_centavos"]}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/api/ventas", "estado": 422, "ip": "127.0.0.1", "ms": 3, "request_id": "40c7a185a7b7"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "WARNING", "evento": "validacion_fallida", "ip": "127.0.0.1", "ruta": "/api/ventas", "campos": ["body.tienda_id"]}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/api/ventas", "estado": 422, "ip": "127.0.0.1", "ms": 2, "request_id": "c7be935f782f"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "WARNING", "evento": "validacion_fallida", "ip": "127.0.0.1", "ruta": "/api/ventas", "campos": ["body.es_admin"]}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/api/ventas", "estado": 422, "ip": "127.0.0.1", "ms": 3, "request_id": "76812e527d09"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "WARNING", "evento": "validacion_fallida", "ip": "127.0.0.1", "ruta": "/api/ventas", "campos": ["body.referencia"]}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/api/ventas", "estado": 422, "ip": "127.0.0.1", "ms": 3, "request_id": "f6c55d706039"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "WARNING", "evento": "validacion_fallida", "ip": "127.0.0.1", "ruta": "/api/ventas", "campos": ["body.16"]}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/api/ventas", "estado": 422, "ip": "127.0.0.1", "ms": 1, "request_id": "e84c7a32d94e"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "WARNING", "evento": "cuerpo_demasiado_grande", "ip": "127.0.0.1", "ruta": "/api/ventas", "bytes": 10085, "request_id": "8748c6296ae1"}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "venta_registrada", "usuario": "cliente-lab", "venta_id": "174341999e6341ee971b2b7d83a2b685", "tienda_id": 7, "monto_centavos": 15000}
+{"ts": "2026-11-30T20:29:27-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/api/ventas", "estado": 201, "ip": "127.0.0.1", "ms": 11, "request_id": "fef072294ba8"}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "WARNING", "evento": "replay_detectado", "ip": "127.0.0.1", "ruta": "/api/ventas", "usuario": "cliente-lab"}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/api/ventas", "estado": 409, "ip": "127.0.0.1", "ms": 3, "request_id": "79f0f8a70a1d"}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "INFO", "evento": "venta_idempotente", "usuario": "cliente-lab", "venta_id": "174341999e6341ee971b2b7d83a2b685"}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/api/ventas", "estado": 200, "ip": "127.0.0.1", "ms": 3, "request_id": "f3de34d0a76c"}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "WARNING", "evento": "replay_timestamp_invalido", "ip": "127.0.0.1", "ruta": "/api/ventas", "usuario": "cliente-lab"}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/api/ventas", "estado": 400, "ip": "127.0.0.1", "ms": 3, "request_id": "978708bcb366"}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "WARNING", "evento": "login_fallido", "ip": "127.0.0.1", "usuario": "atacante-lab"}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/auth/token", "estado": 401, "ip": "127.0.0.1", "ms": 2, "request_id": "21ece679b6dd"}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "WARNING", "evento": "login_fallido", "ip": "127.0.0.1", "usuario": "atacante-lab"}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/auth/token", "estado": 401, "ip": "127.0.0.1", "ms": 2, "request_id": "ac33de2b62fd"}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "WARNING", "evento": "login_fallido", "ip": "127.0.0.1", "usuario": "atacante-lab"}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/auth/token", "estado": 401, "ip": "127.0.0.1", "ms": 2, "request_id": "a285432b9fdc"}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "WARNING", "evento": "login_fallido", "ip": "127.0.0.1", "usuario": "atacante-lab"}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/auth/token", "estado": 401, "ip": "127.0.0.1", "ms": 2, "request_id": "7a91f18f941d"}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "WARNING", "evento": "login_fallido", "ip": "127.0.0.1", "usuario": "atacante-lab"}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/auth/token", "estado": 401, "ip": "127.0.0.1", "ms": 3, "request_id": "8ca7a9dddf18"}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "WARNING", "evento": "fuerza_bruta_bloqueada", "ip": "127.0.0.1", "usuario": "atacante-lab", "espera_s": 900}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/auth/token", "estado": 429, "ip": "127.0.0.1", "ms": 2, "request_id": "a0615a619f6b"}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "WARNING", "evento": "fuerza_bruta_bloqueada", "ip": "127.0.0.1", "usuario": "atacante-lab", "espera_s": 900}
+{"ts": "2026-11-30T20:29:28-0600", "nivel": "INFO", "evento": "peticion", "metodo": "POST", "ruta": "/auth/token", "estado": 429, "ip": "127.0.0.1", "ms": 2, "request_id": "cc7859d15a55"}

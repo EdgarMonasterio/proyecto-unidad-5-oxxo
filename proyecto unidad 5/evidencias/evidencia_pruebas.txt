@@ -1,0 +1,22 @@
+Evidencia de pruebas de entradas ilegitimas - 2026-11-30 20:29:28 - objetivo http://127.0.0.1:8000
+BLOQUEADO | Control positivo     | venta valida con token                           | esperado=201 obtenido=201 
+BLOQUEADO | Sin token            | POST /api/ventas sin Authorization               | esperado=401 obtenido=401 
+BLOQUEADO | Token alterado       | firma modificada                                 | esperado=401 obtenido=401 
+BLOQUEADO | Token alg=none       | token sin firma                                  | esperado=401 obtenido=401 
+BLOQUEADO | Control positivo     | GET /api/inventario/REFR-600                     | esperado=200 obtenido=200 
+BLOQUEADO | Inyeccion SQL        | sku = OR logico                                  | esperado=422 obtenido=422 
+BLOQUEADO | Inyeccion SQL        | sku = DROP TABLE                                 | esperado=422 obtenido=422 
+BLOQUEADO | Inyeccion SQL        | sku = UNION                                      | esperado=422 obtenido=422 
+BLOQUEADO | Datos malformados    | cantidad negativa                                | esperado=422 obtenido=422 
+BLOQUEADO | Datos malformados    | tipo incorrecto (texto)                          | esperado=422 obtenido=422 
+BLOQUEADO | Datos malformados    | tienda fuera de rango                            | esperado=422 obtenido=422 
+BLOQUEADO | Datos malformados    | campo extra no permitido                         | esperado=422 obtenido=422 
+BLOQUEADO | Datos malformados    | referencia con simbolos                          | esperado=422 obtenido=422 
+BLOQUEADO | Datos malformados    | JSON roto                                        | esperado=422 obtenido=422 
+BLOQUEADO | Cuerpo gigante       | 10 KB de datos                                   | esperado=413 obtenido=413 
+BLOQUEADO | Replay               | primer envio (legitimo)                          | esperado=201 obtenido=201 
+BLOQUEADO | Replay               | mismo nonce reenviado                            | esperado=409 obtenido=409 
+BLOQUEADO | Idempotencia         | reintento: no cobra dos veces                    | esperado=200 obtenido=200 mismo venta_id
+BLOQUEADO | Replay               | timestamp de hace 1 hora                         | esperado=400 obtenido=400 
+BLOQUEADO | Fuerza bruta         | 7 logins fallidos seguidos                       | esperado=(401, 429) obtenido=401 secuencia=[401, 401, 401, 401, 401, 429, 429]
+BLOQUEADO | Fuerza bruta         | bloqueo tras 5 fallos (429)                      | esperado=429 obtenido=429 
